@@ -1,14 +1,14 @@
 {
- "inicio": "2026-12-02T04:48:52",
- "fim": "2026-12-02T04:50:18",
- "total": 182,
- "novos": 14,
+ "inicio": "2026-12-03T09:27:40",
+ "fim": "2026-12-03T09:28:27",
+ "total": 185,
+ "novos": 10,
  "erros": [],
  "log": [
-  "04:48:52 PCI SP: 180 concursos",
-  "04:48:53 PCI NACIONAL: 2 concursos",
-  "04:48:54 182 concursos na lista, 14 novos, 80 para detalhar",
-  "04:50:18 Atualização concluída"
+  "09:27:41 PCI SP: 183 concursos",
+  "09:27:41 PCI NACIONAL: 2 concursos",
+  "09:27:44 185 concursos na lista, 10 novos, 39 para detalhar",
+  "09:28:27 Atualização concluída"
  ],
  "repo": "guiduraesz-netizen/radar-concurso"
 }
